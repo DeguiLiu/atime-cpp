@@ -29,7 +29,7 @@ Header-only time library with nanosecond precision, refactored from Apollo Cyber
 include(FetchContent)
 FetchContent_Declare(
     atime
-    GIT_REPOSITORY https://gitee.com/liudegui/apollo-cyber-time.git
+    GIT_REPOSITORY https://gitee.com/liudegui/atime-cpp.git
     GIT_TAG        master
     GIT_SHALLOW    TRUE
 )

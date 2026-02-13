@@ -15,7 +15,7 @@ ATime 是从 Apollo Cyber RT 时间库重构而来的 C++14 header-only 库，�
 ### 1.2 文件结构
 
 ```
-apollo-cyber-time/
+atime-cpp/
 ├── include/atime/
 │   └── time.hpp              # 单头文件 (~620 行)
 ├── tests/
@@ -315,7 +315,7 @@ namespace atime::literals {
 include(FetchContent)
 FetchContent_Declare(
     atime
-    GIT_REPOSITORY https://gitee.com/liudegui/apollo-cyber-time.git
+    GIT_REPOSITORY https://gitee.com/liudegui/atime-cpp.git
     GIT_TAG        master
     GIT_SHALLOW    TRUE
 )
