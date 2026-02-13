@@ -4,6 +4,7 @@
 
 仅头文件的纳秒精度时间库，重构自 Apollo Cyber RT。
 
+[![CI](https://github.com/DeguiLiu/atime-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/DeguiLiu/atime-cpp/actions/workflows/ci.yml)
 ![C++](https://img.shields.io/badge/C%2B%2B-14-blue)
 ![License](https://img.shields.io/badge/License-Apache%202.0-yellow)
 ![Platform](https://img.shields.io/badge/Platform-ARM%20%7C%20x86-green)
